@@ -18,9 +18,9 @@ What is Compilation?
 Compilation is the process of turning source code into an executable, an executable is something that a computer can run. To transform a program into an executable a series of steps have to be completed including:
 
 - Preprocessing
-- Compiler
-- Assembler
-- Linker
+- Compiling
+- Assembling
+- Linking
 
 #### Preprocessing
 
@@ -28,7 +28,7 @@ This step is responsible for dealing with all of our # symbols. This includes ou
 
 #### Compiler
 
-Converts the C code into assembly (machine code)
+Converts the C code into assembly (human readable machine code)
 
 #### Assembler
 
@@ -78,7 +78,7 @@ objdump -d -r assembled.o
 Links our header
 
 ```bash
-clang main.o -o main
+clang assembled.o -o main
 objdump -d -r main
 ```
 
@@ -119,5 +119,6 @@ People sometimes don't like using CMake because it makes you follow a set approa
 - [Clang](https://clang.llvm.org/)
 - [LLVM](https://www.llvm.org/)
 - [Cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
-- [C_programming_Reddit](https://www.reddit.com/r/C_Programming/comments/heoakd/what_is_the_point_of_cmakevs_make/)
+- [C Programming Reddit](https://www.reddit.com/r/C_Programming/comments/heoakd/what_is_the_point_of_cmakevs_make/)
 - [Make](https://www.gnu.org/software/make/manual/make.html#Introduction)
+- [Clang Flags](https://clang.llvm.org/docs/ClangCommandLineReference.html)
