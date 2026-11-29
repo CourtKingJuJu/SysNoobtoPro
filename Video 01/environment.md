@@ -38,6 +38,10 @@ Converts the assembly code into machine-code object files.
 
 Combines object files and libraries into a single executable program and gives symbol references and assigns memory addresses. You can think of this as bridging the gap between individual parts.
 
+Their are two types of Linking Static and Dynamic. In static linking the required code is directly added to the executable during the linking processes normally resulting in bigger executables.
+
+Dynamic allows multiple programs to use the the shared library code by referring to shared libraries that is only loaded and linked when needed. This normally reduces executable size because the code is not copied directly into the executable and thus this is the default.
+
 #### What is the Compiler then (GCC, Clang)
 
 So this gets a little confusing because people will abstract GCC and Clang as compilers but we just identified that a compiler is a single step in the process.
@@ -77,6 +81,10 @@ Links our header
 clang main.o -o main
 objdump -d -r main
 ```
+
+## Make & CMake
+
+
 
 ### Sources
 
