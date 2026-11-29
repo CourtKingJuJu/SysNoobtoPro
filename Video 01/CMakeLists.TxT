@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.23)
+
+project(MyProgram)
+
+add_executable(MyProgram)
+
+target_sources(MyProgram PRIVATE main.c)

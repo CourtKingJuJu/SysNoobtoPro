@@ -84,10 +84,40 @@ objdump -d -r main
 
 ## Make & CMake
 
+Basics of CMake and Make.
 
+### Why are these important
+
+CMake and Make operate together and they are important for saving developers times from writing long compiler functions and helps support cross-platform development.
+
+```bash
+clang main.c helper.c utils.c -o my_program
+```
+
+### Make vs. CMake
+
+Make is a tool that executes build rules describing targets and dependencies. Where CMake generates build-system files for tools like make (Or Ninja).
+
+Make is often considered the builder. It reads makefiles that have specific instructions and terminal commands telling the compiler how to turn the source code into an executable. Importantly it also tracks timestamps so it only recompile files that have been changed which can save time on larger projects.
+
+CMake helps us write make files. This is because writing makefiles by hand is something that takes a lot of time and can be very error-prone. especially if you need to start hand coding your own make files for cross platform projects. This is why we write these high level CMakeList.TxT files, these will automatically detect our operating system and installed compilers and generate the native build files for our operating system.
+
+Running Make:
+
+```bash
+cmake -S . -B build
+cmake --build build
+```
+
+### Criticisms
+
+People sometimes don't like using CMake because it makes you follow a set approach that doesn't offer/breaks when trying to add more flexibility, "The price you pay for cross platform builds having to do things the CMake way".
 
 ### Sources
 
 - [Compilation Process Of C Programs](https://www.geeksforgeeks.org/c/compiling-a-c-program-behind-the-scenes/)
 - [Clang](https://clang.llvm.org/)
 - [LLVM](https://www.llvm.org/)
+- [Cmake](https://cmake.org/cmake/help/latest/guide/tutorial/index.html)
+- [C_programming_Reddit](https://www.reddit.com/r/C_Programming/comments/heoakd/what_is_the_point_of_cmakevs_make/)
+- [Make](https://www.gnu.org/software/make/manual/make.html#Introduction)
