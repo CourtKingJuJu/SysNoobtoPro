@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <limits.h> // Integer and char limits
 #include <float.h> // Floating point limits
+#include <stdint.h>
 
 int main() {
 

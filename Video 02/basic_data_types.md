@@ -70,6 +70,27 @@ DT modifiers are keywords that are used to modify the size, range and sign of th
 
 ### long & short
 
+Short is a modifier used with integer data types to reduce their memory size and range.
+
+- This will typically reduce an int to 2 bytes (16 bits)
+- A shorts values normally range from -32,768 to 32,767
+
+Long is a modifier used with various data types but normally just int. It does the opposite of short and increases their memory size and range.
+
+- You can have a long double but not a long float as thats just a double
+- you can have a long long integer but not a long long double
+
+### unsigned & signed
+
+The unsigned modifier is used with integer data types to only store non-negative numbers.
+
+- By removing the sign bit it increases the max positive value that can be stored.
+- it can be combined with the other modifiers to create short or long unsigned data types.
+
+Signed is the default modifier. it indicates that the value can be both positive and negative
+
+- Available size & ranges are the ones we specified above.
+
 ## Bool & Void
 
 Boolean is a newer type to c, previously it was _Bool but no size and range was specified 
@@ -85,3 +106,10 @@ Void Represents no value or an empty type and is also used in functions that hav
 - Void has no Size or range
 - Typically considered "Incomplete" compared to 0-bytes
 - Void does not have a specific format like the other data types
+
+## Take away points
+
+In c it guarantees the next type is at least as large (>=) as the previous type.
+
+And it will follow this standard
+char → short → int → long → long long → float → double → long double
