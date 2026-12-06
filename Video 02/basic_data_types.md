@@ -90,7 +90,6 @@ The unsigned modifier is used with integer data types to only store non-negative
 - it can be combined with the other modifiers to create short or long unsigned data types.
 - Format %u (typically added like unsigned short is %hu)
 
-
 Signed is the default modifier. it indicates that the value can be both positive and negative
 
 - Available size & ranges are the ones we specified above.
