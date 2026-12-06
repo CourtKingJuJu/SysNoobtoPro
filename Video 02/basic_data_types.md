@@ -74,11 +74,13 @@ Short is a modifier used with integer data types to reduce their memory size and
 
 - This will typically reduce an int to 2 bytes (16 bits)
 - A shorts values normally range from -32,768 to 32,767
+- Format %hi or %hd
 
 Long is a modifier used with various data types but normally just int. It does the opposite of short and increases their memory size and range.
 
 - You can have a long double but not a long float as thats just a double
 - you can have a long long integer but not a long long double
+- Format %li or ld
 
 ### unsigned & signed
 
@@ -86,6 +88,8 @@ The unsigned modifier is used with integer data types to only store non-negative
 
 - By removing the sign bit it increases the max positive value that can be stored.
 - it can be combined with the other modifiers to create short or long unsigned data types.
+- Format %u (typically added like unsigned short is %hu)
+
 
 Signed is the default modifier. it indicates that the value can be both positive and negative
 
@@ -93,7 +97,7 @@ Signed is the default modifier. it indicates that the value can be both positive
 
 ## Bool & Void
 
-Boolean is a newer type to c, previously it was _Bool but no size and range was specified 
+Boolean is a newer type to c, previously it was _Bool but no size and range was specified
 
 - In C23 was given a size and range
 - The size of a bool is always 1 bit but requires a byte of memory
@@ -113,3 +117,9 @@ In c it guarantees the next type is at least as large (>=) as the previous type.
 
 And it will follow this standard
 char → short → int → long → long long → float → double → long double
+
+## Sources
+
+[Data Types in C](https://www.geeksforgeeks.org/c/data-types-in-c/)
+[Data Type Modifiers in C](https://www.geeksforgeeks.org/c/data-type-modifiers-in-c/)
+[C data types](https://en.wikipedia.org/wiki/C_data_types)
