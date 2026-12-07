@@ -2,12 +2,13 @@
 #include <limits.h> // Integer and char limits
 #include <float.h> // Floating point limits
 #include <stdint.h>
+#include <sys/_types/_u_int16_t.h>
 
 int main() {
 
-    // Integer 
+    // // Integer 
     int a;
-    printf("Size: %li | Range: %d to %d\n", sizeof(a), INT_MIN, INT_MAX);
+    printf("Regular Int: Size: %li | Range: %d to %d\n", sizeof(a), INT_MIN, INT_MAX);
 
     // // Char
     // char c; 
@@ -15,27 +16,27 @@ int main() {
 
     // // Float
     // float f;
-    // printf("Size: %li | Range: %e to %e\n", sizeof(f), -FLT_MAX, FLT_MAX);
+    // printf("Size: %li | Range: %f to %f\n", sizeof(f), -FLT_MAX, FLT_MAX);
 
     // // Double
-    // double d;
-    // printf("Size: %li | Range: %e to %e\n", sizeof(f), -DBL_MAX, DBL_MAX);
+    // double d; 
+    // printf("Size: %li | Range: %lf to %lf\n", sizeof(d), -DBL_MAX, DBL_MAX);
 
-    // // Short
+    // Short
     // short int si;
     // printf("Size: %li | Range: %d to %d\n", sizeof(si), SHRT_MIN, SHRT_MAX);
 
-    // // Long
+    // Long
     // long int li; //li
     // long long int lli; //lli
     // long double dl; // %Lf
     // printf("Size: %li | Range: %li to %li\n", sizeof(li), LONG_MIN, LONG_MAX);
     // printf("Size: %li | Range: %lli to %lli\n", sizeof(lli), LONG_LONG_MIN, LONG_LONG_MAX);
-    // printf("Size: %li | Range: %Le to %Le\n", sizeof(dl), LDBL_MIN, LDBL_MAX);
+    // printf("Size: %li | Range: %Lf to %Lf\n", sizeof(dl), LDBL_MIN, LDBL_MAX);
 
-    // // Unsigned 
+    // Unsigned 
+    int ui = -1;
     // char uc = 'c';
-    // int ui = -3;
     // printf("Value: %u | Size: %li | Range: 0 to %u\n", ui, sizeof(ui), UINT_MAX);
     // printf("Value: %u | Size: %li | Range: 0 to %u\n", uc, sizeof(uc), UCHAR_MAX);
 
