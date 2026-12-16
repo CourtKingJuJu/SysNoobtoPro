@@ -11,5 +11,4 @@ Arrays in C are fixed size collection of the same data type stored in contiguous
 - Array indexing starts from 0 in C. I.E. the first element is stored in [0].
 - C Supports one-dimensional and multi-dimensional arrays
 
-
 We will also go through some basic array actions like storing, accessing, modifying, and processing elements.
